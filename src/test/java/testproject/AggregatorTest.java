@@ -16,7 +16,7 @@ public class AggregatorTest {
         Aggregator agr = new Aggregator();
         double val = 20;
         agr.addValue(val);
-        assertThat(agr.getSum()).isEqualTo(val+1);
+        assertThat(agr.getSum()).isEqualTo(val);
     }
 
     @Test
